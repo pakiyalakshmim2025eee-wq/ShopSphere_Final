@@ -5,13 +5,16 @@ import { BrowserRouter } from 'react-router-dom'
 
 import App from './App'
 import CartProvider from './pages/CartContext'
+import {ContextProvider} from './Hooks/NameContext'
 import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>
       <CartProvider>
-        <App />
+        <ContextProvider>
+            <App />
+        </ContextProvider>
       </CartProvider>
     </BrowserRouter>
   </React.StrictMode>

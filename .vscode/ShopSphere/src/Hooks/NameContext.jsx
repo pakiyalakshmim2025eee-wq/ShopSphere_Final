@@ -1,7 +1,7 @@
 
 import React, { createContext } from 'react';
 
-export const NameContext = createContext();
+const NameContext = createContext();
 
 export const ContextProvider = ({ children }) => {
   const data = {

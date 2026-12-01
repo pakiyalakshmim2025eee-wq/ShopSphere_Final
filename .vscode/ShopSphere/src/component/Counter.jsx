@@ -20,7 +20,6 @@ const Counter = () => {
         <h1>Counter application</h1>
         <p>Count is {count} .</p>
         <button onClick={handleincrement}>Increment</button>
-        <t>  </t>
         <button onClick={()=>setCount(count-1)}>Decrement</button>
         <p></p>
         <button onClick={handlereset}>Reset</button><br/><br/>

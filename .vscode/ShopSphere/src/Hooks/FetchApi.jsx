@@ -14,7 +14,7 @@ const FetchApi = () => {
 
     useEffect(()=>{
       const run = setInterval(()=>{
-            setCount(prev = prev+1)
+            setCount(prev => prev+1)
         },1000)
         return ()=>clearInterval(run)
     },[])

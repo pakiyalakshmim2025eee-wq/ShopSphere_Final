@@ -9,7 +9,7 @@ const Student = () => {
         {SId : 3,StudentName : " Sandhiya"}
      ]
     const handleClick = (id) =>{
-         navigate(`student/${id}`);
+         navigate(`${id}`);
     }
 
   return (
