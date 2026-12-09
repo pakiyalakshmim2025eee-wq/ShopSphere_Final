@@ -15,7 +15,9 @@ const TodoApi = () => {
         fetchApi();
     },[])
     const fetchApi = async()=>{
-        const res = await axios.get(API);
+        const res = await axios.get(API,{
+            withCredentials : true
+        });
         setTodos(res.data);
     }
 
@@ -27,13 +29,15 @@ const TodoApi = () => {
         setEditing(todo._id);
     }
      const handleDelete = async(todo) =>{
-        await axios.delete(`${API}${todo._id}`)
+        await axios.delete(`${API}${todo._id}`,{
+            withCredentials : true
+        })
         fetchApi();
     }
     const handleAddorEdit = async(e) =>{
         e.preventDefault();
         if(editing){
-           await axios.put(`${API}${editing}`,{task:task})
+           await axios.put(`${API}${editing}`,{task:task},{withCredentials:true})
         }
         else{
             await axios.post(`${API}`,{task});
@@ -45,7 +49,7 @@ const TodoApi = () => {
     }
 
     const handleCompleted = async(todo)=>{
-       await axios.put(`${API}${todo._id}`,{completed : !todo.completed})
+       await axios.put(`${API}${todo._id}`,{completed : !todo.completed},{withCredentials:true})
        fetchApi()
     }
   return (

@@ -31,6 +31,7 @@ import NotFound from './pages/NotFound'
 import ErrorBoundary from './component/ErrorBoundary'
 import TodoApi from './component/TodoApi'
 import AIChat from './pages/AIChat'
+import SocketEg from './pages/SocketEg'
 
 const App = () => {
   return (
@@ -68,6 +69,7 @@ const App = () => {
           <Route path="fileupload" element={<Upload/>}/>
 
           <Route path="user" element={<User />} />
+           <Route path="socket" element={<SocketEg />} />
           <Route path="aichat" element={<AIChat/>} />
           {/* Course Routes */}
           <Route path="course" element={<Course />}>

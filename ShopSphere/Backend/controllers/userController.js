@@ -35,15 +35,17 @@ exports.userLogin = async(req,res,next) =>{
         })
            res.status(200).json({
             message : "Login Successfull",
-            userData,
-            token
+            user :{
+                id : userData._id,
+                email : userData.email,
+                role : userData.role
+            }
 
            })
         }
         catch(err){
             next(err);
         }
-
 }
 
 exports.userSignup = async(req,res,next)=>{

@@ -34,7 +34,7 @@ const AIChat = () => {
       {answer &&  
         <div>
            <h1>AI - Response</h1>
-          <ReactMarkdown remarkPlugins={remarkGfm}>{answer}</ReactMarkdown>
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>{answer}</ReactMarkdown>
         </div>}
     </div>
   )
