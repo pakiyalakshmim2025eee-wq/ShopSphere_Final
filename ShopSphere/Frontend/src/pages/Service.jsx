@@ -1,6 +1,7 @@
 import React from 'react'
 
 const Service = () => {
+  const message = ['java','c']
   return (
     <>
       <h1>Service</h1>
