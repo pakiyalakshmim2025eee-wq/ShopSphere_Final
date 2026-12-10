@@ -15,7 +15,7 @@ const app = express();
 
 app.use(express.json());
 app.use(cors({
-    origin : 'https://shop-sphere-final.vercel.app/',
+    origin : true ,
     credentials : true
 }));
 app.use(helmet());

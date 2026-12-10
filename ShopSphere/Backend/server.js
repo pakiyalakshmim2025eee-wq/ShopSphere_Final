@@ -8,7 +8,7 @@ const server = http.createServer(app);
 
 const io = new Server(server,{
     cors:{
-        origin:'https://shop-sphere-final.vercel.app/',
+        origin: true,
         methods : ['GET','POST'],
         credentials : true 
     }
