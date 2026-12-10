@@ -14,7 +14,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 
-const UPLOAD_URL = "http://localhost:3000/file/aws";
+const UPLOAD_URL = " https://shopsphere-final-1.onrender.com/file/aws";
 
 export default function FileUpload({ onSuccess, onError, accept }) {
 

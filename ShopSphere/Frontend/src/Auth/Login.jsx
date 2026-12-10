@@ -9,7 +9,7 @@ const Login = () => {
     // const [password,setPassword] = useState("");
     const [message,setMessage] = useState("");
     const navigate = useNavigate();
-    const API = 'http://localhost:3000'
+    const API = ' https://shopsphere-final-1.onrender.com'
     const userSchema = z.object({
         
         email : z.string().email("Invalid email . "),
