@@ -11,7 +11,7 @@ import {
 import './Signup.css';
 
 const API_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://https://shopsphere-final-2.onrender.com/api';
+  import.meta.env.VITE_API_BASE_URL || 'https://shopsphere-final-2.onrender.com/api';
 
 const Signup = () => {
   const [name, setName] = useState('');

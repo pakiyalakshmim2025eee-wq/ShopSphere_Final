@@ -9,8 +9,7 @@ const app = express();
 
 // CORS Configuration
 const allowedOrigins = [
-    'https://shopspherefinal.vercel.app',
-    'http://localhost:5173'
+    'https://shopspherefinal.vercel.app'
 ];
 
 app.use(cors({
