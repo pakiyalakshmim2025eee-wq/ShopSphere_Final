@@ -12,7 +12,7 @@ import { useCart } from '../context/CartContext';
 import './Products.css';
 
 const API_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
+  import.meta.env.VITE_API_BASE_URL || 'http://https://shopsphere-final-2.onrender.com/api';
 
 const categories = [
   'All',

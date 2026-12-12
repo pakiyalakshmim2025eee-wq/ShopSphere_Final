@@ -14,7 +14,7 @@ const MINIMUM_ORDER_AMOUNT = 3000;
 const DISCOUNT_PERCENTAGE = 10;
 
 const API_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api';
+  import.meta.env.VITE_API_BASE_URL || 'http://https://shopsphere-final-2.onrender.com/api';
 
 const Checkout = () => {
   const { cartItems, totalPrice, clearCart } = useCart();
