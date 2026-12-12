@@ -1,5 +1,5 @@
 
-const mongoose = require('mongoose')
+const mongoose = require('mongoose');
 
 const orderSchema = new mongoose.Schema({
 
@@ -24,9 +24,27 @@ const orderSchema = new mongoose.Schema({
         }
     ],
 
+    subtotal: {
+        type: Number,
+        required: true,
+        min: 0
+    },
+
+    discount: {
+        type: Number,
+        default: 0,
+        min: 0
+    },
+
     totalAmount: {
         type: Number,
-        required: true
+        required: true,
+        min: 0
+    },
+
+    shippingCharge: {
+        type: Number,
+        default: 0
     },
 
     shippingAddress: {
@@ -51,6 +69,6 @@ const orderSchema = new mongoose.Schema({
         default: 'Placed'
     }
 
-}, { timestamps: true })
+}, { timestamps: true });
 
-module.exports = mongoose.model('Order', orderSchema)
+module.exports = mongoose.model('Order', orderSchema);
